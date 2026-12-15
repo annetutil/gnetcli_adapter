@@ -154,7 +154,7 @@ async def get_config(breed: str) -> List[str]:
     elif breed.startswith(("h3c", "vrp", "ipn")):
         return ["display current-configuration"]
     elif breed.startswith("sros"):
-        return ["admin show configuration | no-more"]
+        return ["admin show configuration | no-more", "admin show configuration bof | no-more"]
     elif breed.startswith("aruos"):
         return ["show ap-env", "show running-config no-encrypt"]
     raise Exception("unknown breed %r" % breed)
